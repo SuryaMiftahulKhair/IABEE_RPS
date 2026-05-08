@@ -1,0 +1,23 @@
+{
+  "name": "iabee_rps",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w apps/admin",
+    "build": "npm run build -w apps/admin",
+    "start": "npm run start -w apps/admin",
+    "lint": "npm run lint -w apps/admin",
+    "type-check": "npm run type-check -w apps/admin"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "IABEE RPS - Monorepo Project"
+}
